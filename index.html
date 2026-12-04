@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Nwaekelumma Stephanie Chiagoziem C. — Computer Science student focused on Cloud Engineering, DevOps, Technical Support, and reliable business systems tailored for Seamfony Technologies." />
+  <title>Nwaekelumma Stephanie Chiagoziem C. | Portfolio for Seamfony Technologies</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64'%3E%3Crect width='64' height='64' fill='%230f172a'/%3E%3Crect x='4' y='4' width='56' height='56' fill='none' stroke='%2338bdf8' stroke-width='1.5'/%3E%3Ctext x='32' y='41' font-family='Georgia, serif' font-size='24' font-weight='bold' fill='%23ffffff' text-anchor='middle' letter-spacing='1'%3ENS%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg-page: #ffffff;
+      --bg-subtle: #f4f7fb;
+      --bg-muted: #e8eef5;
+      --bg-dark: #0f172a;
+      --accent: #0369a1;
+      --accent-dark: #075985;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #475569;
+      --border-light: #dce4ee;
+      --border-medium: #b8c7d9;
+      --border-dark: #0f172a;
+
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-serif: Georgia, "Times New Roman", Times, serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+      --container-max: 1020px;
+      --header-height: 68px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-height) + 16px);
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--text-primary);
+      background-color: var(--bg-page);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent-dark);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+    }
+
+    a:hover, a:focus-visible {
+      color: var(--text-primary);
+      text-decoration-thickness: 2px;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--bg-dark);
+      color: #ffffff;
+      padding: 10px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      z-index: 1000;
+    }
+
+    .skip-link:focus {
+      left: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(255, 255, 255, 0.97);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: var(--header-height);
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-primary);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-monogram {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      background-color: var(--bg-dark);
+      color: #ffffff;
+      font-family: var(--font-serif);
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .brand-text {
+      font-size: 0.95rem;
+    }
+
+    .primary-nav ul {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      display: inline-block;
+      padding: 6px 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--text-primary);
+      border-bottom-color: var(--accent);
+    }
+
+    .nav-link.nav-cta {
+      margin-left: 6px;
+      padding: 6px 12px;
+      border: 1px solid var(--bg-dark);
+      background-color: var(--bg-dark);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .nav-link.nav-cta:hover, .nav-link.nav-cta.active {
+      background-color: var(--accent-dark);
+      border-color: var(--accent-dark);
+      color: #ffffff;
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-medium);
+      padding: 8px;
+      cursor: pointer;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .nav-toggle-bar {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background-color: var(--text-primary);
+    }
+
+    /* Sections */
+    .section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .section-index {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent-dark);
+      letter-spacing: 0.06em;
+    }
+
+    .section-header h2 {
+      margin: 0;
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .section-lead {
+      max-width: 780px;
+      margin: 0 0 28px 0;
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+    }
+
+    /* Hero */
+    .hero-section {
+      padding: 72px 0 60px;
+      background-color: var(--bg-subtle);
+    }
+
+    .eyebrow {
+      margin: 0 0 12px 0;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-dark);
+      font-weight: 600;
+    }
+
+    .hero-title {
+      margin: 0 0 12px 0;
+      font-size: clamp(1.8rem, 4vw, 2.65rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-headline {
+      margin: 0 0 20px 0;
+      font-size: clamp(1.05rem, 2vw, 1.22rem);
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .hero-intro {
+      max-width: 760px;
+      margin: 0 0 28px 0;
+      font-size: 1.04rem;
+      color: var(--text-secondary);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 38px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 20px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1.5px solid var(--bg-dark);
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background-color: var(--bg-dark);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-dark);
+      border-color: var(--accent-dark);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background-color: #ffffff;
+      color: var(--text-primary);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-dark);
+      color: #ffffff;
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.85rem;
+    }
+
+    .quick-facts {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 0;
+      padding-top: 26px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .fact-item dt {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .fact-item dd {
+      margin: 0;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    /* Alignment & About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .about-main p {
+      margin: 0 0 16px 0;
+      color: var(--text-secondary);
+    }
+
+    .about-card {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      border-left: 3px solid var(--accent);
+      padding: 22px 24px;
+    }
+
+    .about-card h3 {
+      margin: 0 0 14px 0;
+      font-size: 1.04rem;
+      font-weight: 700;
+    }
+
+    .clean-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    .clean-list li {
+      margin-bottom: 10px;
+    }
+
+    /* Skills */
+    .skills-layout {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .group-label {
+      margin: 0 0 14px 0;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .skill-card {
+      border: 1px solid var(--border-light);
+      padding: 22px 24px;
+      background-color: #ffffff;
+    }
+
+    .skill-card h4 {
+      margin: 0 0 10px 0;
+      font-size: 1.06rem;
+      font-weight: 700;
+    }
+
+    .skill-card p {
+      margin: 0 0 16px 0;
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    .learning-card {
+      border: 1.5px solid var(--accent);
+      background-color: var(--bg-subtle);
+      padding: 24px 26px;
+    }
+
+    .badge-outline {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 8px;
+      border: 1px solid var(--accent);
+      color: var(--accent-dark);
+      margin-bottom: 8px;
+      background-color: #ffffff;
+    }
+
+    .learning-card h3 {
+      margin: 0 0 10px 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .learning-card p {
+      margin: 0 0 16px 0;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .tag-list li {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border: 1px solid var(--border-medium);
+      background-color: #ffffff;
+      color: var(--text-primary);
+    }
+
+    /* Projects */
+    .project-featured {
+      border: 1.5px solid var(--bg-dark);
+      padding: 28px 30px;
+      margin-bottom: 24px;
+      background-color: #ffffff;
+    }
+
+    .project-card {
+      border: 1px solid var(--border-light);
+      padding: 26px 28px;
+      background-color: #ffffff;
+    }
+
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .project-meta {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .project-top h3 {
+      margin: 0;
+      font-size: 1.32rem;
+      font-weight: 700;
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .project-summary {
+      margin: 0 0 20px 0;
+      font-size: 0.98rem;
+      color: var(--text-secondary);
+    }
+
+    .architecture-box {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-light);
+      padding: 18px 20px;
+      margin-bottom: 22px;
+    }
+
+    .arch-title {
+      margin: 0 0 14px 0;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    .arch-flow {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    .arch-node {
+      border: 1px solid var(--border-medium);
+      background-color: #ffffff;
+      padding: 12px;
+    }
+
+    .arch-step {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .arch-node p {
+      margin: 0;
+      font-size: 0.82rem;
+      line-height: 1.45;
+      color: var(--text-secondary);
+    }
+
+    .arch-connector {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--accent-dark);
+    }
+
+    .project-details h4 {
+      margin: 0 0 10px 0;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .detail-list {
+      margin: 0 0 20px 0;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .detail-list li {
+      margin-bottom: 8px;
+    }
+
+    /* Timeline & Contact */
+    .timeline-card {
+      border: 1px solid var(--border-light);
+      padding: 24px 26px;
+      background-color: #ffffff;
+    }
+
+    .timeline-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .education-card .timeline-top {
+      margin-bottom: 0;
+    }
+
+    .timeline-top h3 {
+      margin: 0 0 4px 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .timeline-org {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .timeline-date {
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .contact-item {
+      border: 1px solid var(--border-light);
+      padding: 18px 20px;
+      background-color: var(--bg-subtle);
+    }
+
+    .contact-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .contact-value {
+      margin: 0 0 10px 0;
+      font-size: 0.96rem;
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .contact-item .contact-value:last-child {
+      margin-bottom: 0;
+    }
+
+    .copy-btn {
+      background-color: #ffffff;
+      border: 1px solid var(--border-medium);
+      padding: 4px 10px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      cursor: pointer;
+      color: var(--text-primary);
+    }
+
+    .copy-btn:hover {
+      border-color: var(--bg-dark);
+      background-color: var(--bg-dark);
+      color: #ffffff;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--border-light);
+      padding: 28px 0;
+      background-color: var(--bg-subtle);
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-inner p {
+      margin: 0;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    @media (max-width: 900px) {
+      .quick-facts, .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .about-grid, .skills-grid {
+        grid-template-columns: 1fr;
+      }
+      .arch-flow {
+        grid-template-columns: 1fr;
+      }
+      .arch-connector {
+        transform: rotate(90deg);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav-toggle {
+        display: flex;
+      }
+      .primary-nav {
+        display: none;
+        position: absolute;
+        top: var(--header-height);
+        left: 0;
+        right: 0;
+        background-color: #ffffff;
+        border-bottom: 1.5px solid var(--bg-dark);
+        padding: 16px 24px;
+      }
+      .primary-nav.open {
+        display: block;
+      }
+      .primary-nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .section {
+        padding: 48px 0;
+      }
+      .quick-facts, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .project-featured, .project-card {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Nwaekelumma Stephanie Chiagoziem C. Home">
+        <span class="brand-monogram">NS</span>
+        <span class="brand-text">Nwaekelumma Stephanie C.</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#seamfony-fit" class="nav-link">Seamfony Alignment</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section id="home" class="section hero-section">
+      <div class="container">
+        <p class="eyebrow">Prepared for Seamfony Technologies · Abuja, Nigeria</p>
+        <h1 class="hero-title">NWAEKELUMMA STEPHANIE CHIAGOZIEM C.</h1>
+        <p class="hero-headline">Computer Science Student | Full-Stack Web, Operations Monitoring & Entry-Level Cloud / Support</p>
+        <p class="hero-intro">
+          I build reliable web applications, service health-monitoring and incident-tracking tools, and containerised workflows while developing foundational skills in Linux, cloud infrastructure, and technical support.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="#seamfony-fit" class="btn btn-secondary">Why Seamfony Alignment</a>
+        </div>
+
+        <dl class="quick-facts" aria-label="Key Profile Information">
+          <div class="fact-item">
+            <dt>Target Focus</dt>
+            <dd>Software Dev, IT & Technical Support, Cloud / DevOps</dd>
+          </div>
+          <div class="fact-item">
+            <dt>Backend & Data</dt>
+            <dd>Python (FastAPI, SQLAlchemy), Node.js, SQLite & MySQL</dd>
+          </div>
+          <div class="fact-item">
+            <dt>Education</dt>
+            <dd>B.Sc. Computer Science, Baze University (2026)</dd>
+          </div>
+          <div class="fact-item">
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/devstephine" target="_blank" rel="noopener noreferrer">github.com/devstephine</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ALIGNMENT WITH SEAMFONY -->
+    <section id="seamfony-fit" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">01</span>
+          <h2>Alignment with Seamfony Technologies</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main">
+            <p>
+              Seamfony Technologies builds business software solutions—such as Laboratory Information Management Systems (LIMS), Hostel Room Reservation & Management Systems, Phalcon Membership Information Management Systems, and School Payment Portals—alongside software development, business support services, and IT consultancy for organisations.
+            </p>
+            <p>
+              My project experience aligns naturally with systems where uptime, data integrity, clear workflows, and operational support matter: building relational database-backed applications, implementing service reachability checks and incident logs, creating backup and recovery procedures, and writing clear technical documentation.
+            </p>
+          </div>
+
+          <aside class="about-card" aria-label="Relevant Strengths for Seamfony">
+            <h3>How My Background Matches</h3>
+            <ul class="clean-list">
+              <li><strong>Structured Business Workflows:</strong> Built staged lab workflows and relational record persistence in my Baze University final-year simulator.</li>
+              <li><strong>Service & Incident Visibility:</strong> Implemented HTTP health checks, incident tracking, and SQLite backup/recovery in my Cloud Operations Platform.</li>
+              <li><strong>Clear Documentation & Support Readiness:</strong> Document system setup, architecture flows, and concise technical summaries.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">02</span>
+          <h2>Technical Skills</h2>
+        </div>
+        <p class="section-lead">
+          Organized into tools applied directly in completed projects and core infrastructure technologies currently being developed at a foundational level.
+        </p>
+
+        <div class="skills-layout">
+          <div>
+            <h3 class="group-label">Applied in Completed Projects</h3>
+            <div class="skills-grid">
+              <article class="skill-card">
+                <h4>Backend & Relational Databases</h4>
+                <p>Built REST APIs, database models, and persistent storage layers for operational and simulation web applications.</p>
+                <ul class="tag-list">
+                  <li>Python</li>
+                  <li>FastAPI</li>
+                  <li>SQLAlchemy</li>
+                  <li>SQLite</li>
+                  <li>Node.js</li>
+                  <li>Express</li>
+                  <li>MySQL</li>
+                </ul>
+              </article>
+
+              <article class="skill-card">
+                <h4>Operations, Containers & CI</h4>
+                <p>Packaged services with persistent storage volumes, automated repository checks, and monitored health and incidents.</p>
+                <ul class="tag-list">
+                  <li>Docker</li>
+                  <li>Docker Compose</li>
+                  <li>GitHub Actions (CI)</li>
+                  <li>Git & GitHub</li>
+                  <li>HTTP Health Checks</li>
+                  <li>Incident Tracking</li>
+                  <li>SQLite Backup & Recovery</li>
+                </ul>
+              </article>
+
+              <article class="skill-card">
+                <h4>Authentication & Security Basics</h4>
+                <p>Protected application endpoints using token-based authentication and hashed credentials.</p>
+                <ul class="tag-list">
+                  <li>JWT Authentication</li>
+                  <li>Password Hashing</li>
+                </ul>
+              </article>
+
+              <article class="skill-card">
+                <h4>Frontend & Technical Documentation</h4>
+                <p>Created interactive browser dashboards, visualisations, READMEs, architecture diagrams, and technical reports.</p>
+                <ul class="tag-list">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>HTML5 Canvas API</li>
+                  <li>Chart.js</li>
+                  <li>Architecture Diagrams</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <article class="learning-card">
+            <span class="badge-outline">Foundation Level · Structured Training</span>
+            <h3>Currently Developing in Structured Training</h3>
+            <p>
+              Building foundational skills across operating systems, networking, web servers, and cloud infrastructure to support long-term growth in cloud, DevOps, and systems support:
+            </p>
+            <ul class="tag-list">
+              <li>Linux Command Line</li>
+              <li>Bash Scripting</li>
+              <li>Networking Fundamentals</li>
+              <li>Nginx</li>
+              <li>AWS</li>
+              <li>Terraform</li>
+              <li>Kubernetes</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">03</span>
+          <h2>Projects</h2>
+        </div>
+
+        <article class="project-featured" aria-labelledby="proj-ops">
+          <div class="project-top">
+            <div>
+              <span class="project-meta">Featured Project · Independent Project · 2026</span>
+              <h3 id="proj-ops">Cloud Operations Platform</h3>
+            </div>
+            <div class="project-links">
+              <a href="https://devstephine.github.io/portfolio_cloud_operations_platform/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View Showcase</a>
+              <a href="https://github.com/devstephine/cloud_operations_platform" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Repo</a>
+            </div>
+          </div>
+
+          <p class="project-summary">
+            Full-stack operations platform enabling an operator to register services, monitor reachability health, and log incidents from a browser dashboard, paired with containerised packaging, CI checks, and backup/recovery procedures.
+          </p>
+
+          <div class="architecture-box" role="region" aria-label="Cloud Operations Platform Flow">
+            <h4 class="arch-title">System Flow</h4>
+            <div class="arch-flow">
+              <div class="arch-node">
+                <span class="arch-step">01. Dashboard UI</span>
+                <p>HTML, CSS & JavaScript interface for services, status, and incidents.</p>
+              </div>
+              <div class="arch-connector" aria-hidden="true">→</div>
+              <div class="arch-node">
+                <span class="arch-step">02. FastAPI & Auth</span>
+                <p>Python & FastAPI endpoints with JWT auth and password hashing.</p>
+              </div>
+              <div class="arch-connector" aria-hidden="true">→</div>
+              <div class="arch-node">
+                <span class="arch-step">03. Probes & SQLite</span>
+                <p>HTTP health checks and SQLAlchemy persistence on a Docker volume.</p>
+              </div>
+              <div class="arch-connector" aria-hidden="true">→</div>
+              <div class="arch-node">
+                <span class="arch-step">04. Docker & CI</span>
+                <p>Docker Compose setup, backup/recovery steps, and GitHub Actions CI.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-details">
+            <h4>Key Highlights</h4>
+            <ul class="detail-list">
+              <li>Built backend APIs with Python, FastAPI, and SQLAlchemy over SQLite, secured with JWT authentication and password hashing.</li>
+              <li>Implemented HTTP health checks to verify service reachability and incident tracking to record and follow up on issues.</li>
+              <li>Configured Docker and Docker Compose with a persistent volume, SQLite backup and recovery steps, GitHub Actions CI, and architecture documentation.</li>
+            </ul>
+          </div>
+
+          <ul class="tag-list">
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>SQLAlchemy</li>
+            <li>SQLite</li>
+            <li>JWT</li>
+            <li>Docker & Docker Compose</li>
+            <li>GitHub Actions</li>
+          </ul>
+        </article>
+
+        <article class="project-card" aria-labelledby="proj-sim">
+          <div class="project-top">
+            <div>
+              <span class="project-meta">Final Year Project · Baze University · 2026</span>
+              <h3 id="proj-sim">Practical Physics Experiment Simulator</h3>
+            </div>
+          </div>
+
+          <p class="project-summary">
+            Full-stack web simulator reproducing Simple Pendulum, Hooke’s Law, and Young’s Modulus (cantilever oscillation method) experiments with guided steps, canvas animations, plotting, and database-backed trial storage.
+          </p>
+
+          <div class="project-details">
+            <h4>Key Highlights</h4>
+            <ul class="detail-list">
+              <li>Built interactive HTML, CSS, and JavaScript screens using HTML5 Canvas animations and Chart.js plots to support reading experimental results.</li>
+              <li>Enforced sequential step completion grounded in reference physical experiment measurements.</li>
+              <li>Developed a Node.js and Express backend connected to MySQL to store recorded student trials.</li>
+            </ul>
+          </div>
+
+          <ul class="tag-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>HTML5 Canvas API</li>
+            <li>Chart.js</li>
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>MySQL</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">04</span>
+          <h2>Experience & Activities</h2>
+        </div>
+
+        <article class="timeline-card">
+          <div class="timeline-top">
+            <div>
+              <h3>Volunteer Note-Taker (Technical Content)</h3>
+              <p class="timeline-org">DevFest Abuja 2026, GDG Abuja</p>
+            </div>
+            <span class="timeline-date">October 2026</span>
+          </div>
+          <ul class="detail-list">
+            <li>Captured key takeaways from technical talks across AI, cloud, web, and mobile during a two-day developer conference and submitted concise summaries to the event content team under volunteer lead guidance.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">05</span>
+          <h2>Education</h2>
+        </div>
+
+        <article class="timeline-card education-card">
+          <div class="timeline-top">
+            <div>
+              <h3>B.Sc. Computer Science</h3>
+              <p class="timeline-org">Baze University, Abuja, Nigeria</p>
+            </div>
+            <span class="timeline-date">2026</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">06</span>
+          <h2>Contact</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span class="contact-label">Location</span>
+            <p class="contact-value">Abuja, Nigeria</p>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <p class="contact-value"><a href="mailto:nwaekelummas@gmail.com">nwaekelummas@gmail.com</a></p>
+            <button type="button" class="copy-btn" data-copy="nwaekelummas@gmail.com">Copy Email</button>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Phone</span>
+            <p class="contact-value"><a href="tel:+2348113941267">+2348113941267</a></p>
+            <button type="button" class="copy-btn" data-copy="+2348113941267">Copy Phone</button>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">GitHub</span>
+            <p class="contact-value"><a href="https://github.com/devstephine" target="_blank" rel="noopener noreferrer">github.com/devstephine</a></p>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Project Showcase</span>
+            <p class="contact-value"><a href="https://devstephine.github.io/portfolio_cloud_operations_platform/" target="_blank" rel="noopener noreferrer">Cloud Operations Platform</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Nwaekelumma Stephanie Chiagoziem C. · Abuja, Nigeria</p>
+      <div class="footer-links">
+        <a href="https://github.com/devstephine" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://devstephine.github.io/portfolio_cloud_operations_platform/" target="_blank" rel="noopener noreferrer">Showcase</a>
+        <a href="#top">Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const navToggle = document.querySelector(".nav-toggle");
+      const primaryNav = document.querySelector(".primary-nav");
+      const navLinks = document.querySelectorAll(".nav-link");
+
+      if (navToggle && primaryNav) {
+        navToggle.addEventListener("click", () => {
+          const isExpanded = navToggle.getAttribute("aria-expanded") === "true";
+          navToggle.setAttribute("aria-expanded", String(!isExpanded));
+          primaryNav.classList.toggle("open");
+        });
+
+        navLinks.forEach((link) => {
+          link.addEventListener("click", () => {
+            navToggle.setAttribute("aria-expanded", "false");
+            primaryNav.classList.remove("open");
+          });
+        });
+      }
+
+      const sections = document.querySelectorAll("main section[id]");
+      const updateActiveLink = () => {
+        const scrollPosition = window.scrollY + 120;
+        sections.forEach((section) => {
+          const top = section.offsetTop;
+          const height = section.offsetHeight;
+          const id = section.getAttribute("id");
+          if (scrollPosition >= top && scrollPosition < top + height) {
+            navLinks.forEach((link) => {
+              link.classList.remove("active");
+              if (link.getAttribute("href") === `#${id}`) {
+                link.classList.add("active");
+              }
+            });
+          }
+        });
+      };
+
+      window.addEventListener("scroll", updateActiveLink, { passive: true });
+      updateActiveLink();
+
+      document.querySelectorAll(".copy-btn").forEach((button) => {
+        button.addEventListener("click", async () => {
+          const value = button.getAttribute("data-copy");
+          if (!value) return;
+          const originalLabel = button.textContent;
+          try {
+            await navigator.clipboard.writeText(value);
+            button.textContent = "Copied";
+          } catch {
+            button.textContent = "Select & Copy";
+          }
+          setTimeout(() => {
+            button.textContent = originalLabel;
+          }, 1800);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
